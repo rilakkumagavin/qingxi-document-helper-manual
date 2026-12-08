@@ -10,7 +10,7 @@
 <p class="hero-links"><a class="primary" href="https://sites.google.com/csps.tyc.edu.tw/shis-local/公文助手-程式下載">開啟公文助手程式下載頁</a></p>
 <details><summary>核對下載完整性（SHA-256）</summary>
 <p>在同一個版本資料夾下載 ZIP 和對應的 .sha256 檔。在 PowerShell 執行下列指令，將路徑換成下載的 ZIP，再比對兩份 SHA-256 是否一致。</p>
-<pre>Get-FileHash -LiteralPath 'C:\下載位置\Qingxi-0.10.29-windows-x64.zip' -Algorithm SHA256</pre>
+<pre>Get-FileHash -LiteralPath 'C:\下載位置\Qingxi-0.10.32-windows-x64.zip' -Algorithm SHA256</pre>
 </details>
 </div>
 <h3>Windows 首次安裝</h3>
@@ -33,7 +33,7 @@
 <section id="use" aria-labelledby="h-use">
 <p class="eyebrow">03 / 使用教學</p>
 <h2 id="h-use">公文助手使用說明</h2>
-<p>先看面板的版號。公開下載版為 <strong>v0.10.29</strong>。人工勾選歸檔與面板顯示開關目前是 <strong>v0.10.32 本機測試版</strong>的功能。實際可用項目以已安裝版本為準。</p>
+<p>目前公開下載版為 <strong>v0.10.32</strong>，提供人工勾選歸檔與面板顯示開關。可在公文助手面板上確認已安裝的版號。</p>
 <h3>一鍵下載本文與附件</h3>
 <p>在來文頁按「選擇公文存檔資料夾」，選好後會自動記住。手動貼上 Windows 路徑時，請再按「套用路徑」。按「一鍵下載」後，核對本文、附件數和資料夾內的檔案。<a href="#archive">查看一鍵下載與檔案核對步驟</a></p>
 <h3 id="filing">一鍵簽辦</h3>
@@ -45,8 +45,7 @@
 <h3 id="batch-archive">一鍵歸檔</h3>
 <ol>
 <li>在承辦公文匣切換到「決行公文」，勾選要核對的「存查」公文，按「一鍵歸檔」。</li>
-<li><strong>公開版 v0.10.29：</strong>批示符合「如擬」條件的公文才計入送歸檔件數。確認文號和件數後，按「確認送歸檔」。</li>
-<li><strong>本機測試版 v0.10.32：</strong>查看名單中主管的實際批示，例如「如擬」、「悉」、「閱」或其他交代。「如擬」會以綠色標示。預覽名單預設不勾選，請逐件判讀並勾選確定要歸檔的公文，再按「確認送歸檔」。</li>
+<li>查看主管的實際批示，例如「如擬」、「悉」、「閱」或其他交代。「如擬」會以綠色標示。確認名單初始為空選，請逐件判讀，勾選要歸檔的公文，再按「確認送歸檔」。</li>
 <li>外掛會逐件送往檔管人員。若公文系統停在憑證視窗，請依畫面完成驗證，回清單按「已完成，檢查並續送」。確認畫面回報的送出件數。</li>
 </ol>
 <p>一鍵下載是把檔案存到電腦。一鍵歸檔是把已決行公文送給檔管人員。若批次中途停住，先核對哪些文號已離開清單，再決定是否續送。</p>
@@ -58,7 +57,7 @@
 <li><strong>開 Monica 處理：</strong>由使用者決定是否貼上並送出給外部服務。請依校內規範確認內容可以交給外部服務，並核對回覆。</li>
 <li><strong>加入 Google 行事曆：</strong>確認活動、時間與提醒內容，再至 Google 行事曆儲存。</li>
 </ul>
-<h3 id="panel-visibility">面板顯示設定（v0.10.32 本機測試版）</h3>
+<h3 id="panel-visibility">面板顯示設定</h3>
 <ol>
 <li>捲到公文助手面板底部，按「面板顯示設定」。也可從擴充功能的「開啟設定」進入。</li>
 <li>在「公文助手面板顯示」勾選要顯示的項目。可分別切換「公告到學校網站」、「產生公告 HTML」和「開 Monica 處理」。</li>
